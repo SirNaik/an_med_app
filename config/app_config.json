@@ -1,0 +1,8 @@
+{
+  "app_name": "Medical Analysis Assistant",
+  "version": "1.0.0",
+  "supported_file_types": [".pdf", ".jpg", ".jpeg", ".png", ".txt", ".csv"],
+  "max_file_size_mb": 10,
+  "gigachat_api_url": "https://gigachat.ru/api/v1/chat/completions",
+  "welcome_message_timeout_ms": 5000
+}
